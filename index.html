@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FIFA World Cup Stats</title>
+    <meta
+      name="description"
+      content="A stylish static website for FIFA lovers to explore World Cup champions, top scorers, and tournament facts."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">FIFA World Cup • Stats Hub</p>
+        <h1>Celebrate football history with quick World Cup insights.</h1>
+        <p>
+          Discover champions, top scorers, iconic legends, and fascinating records in one place.
+        </p>
+        <a class="btn" href="#stats">Explore Stats</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="overview" id="stats">
+        <div class="overview-card">
+          <p class="eyebrow">Tournament snapshot</p>
+          <h2>World Cup facts at a glance</h2>
+          <p>
+            From the first edition to the latest tournament, the FIFA World Cup has produced
+            unforgettable drama, legendary players, and record-breaking moments.
+          </p>
+        </div>
+        <div id="statsGrid" class="stats-grid"></div>
+      </section>
+
+      <section class="finals-section">
+        <div class="section-title">
+          <p class="eyebrow">Finals & awards</p>
+          <h2>World Cup finals and standout individual honors</h2>
+        </div>
+        <div class="table-wrapper">
+          <table class="stats-table">
+            <thead>
+              <tr>
+                <th>Year</th>
+                <th>Final</th>
+                <th>Score</th>
+                <th>Golden Ball</th>
+                <th>Golden Boot</th>
+              </tr>
+            </thead>
+            <tbody id="finalsTableBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="highlights">
+        <div class="section-title">
+          <p class="eyebrow">Fan favorites</p>
+          <h2>Legendary names and records</h2>
+        </div>
+        <div id="legendGrid" class="legend-grid"></div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
